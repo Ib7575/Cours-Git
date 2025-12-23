@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background: url('recyclage.png') no-repeat center / cover;
+    height: 100vh;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height: 100vh;
+    /* background-color: #000; */
+}
+.mks{
+    display: inline-block;
+    line-height: 80px;
+    position: absolute;
+    top: 150px;
+    left: 30px;
+    width: 480px;
+    height: 180px;
+    background: linear-gradient(90deg,rgba(150, 251, 255, 0.9),rgb(0, 255, 132));
+    box-shadow: 0 0 5px rgb(0, 0, 0.5);
+}
+.mks span{
+    display: block;
+}
+.mks h1{
+    position: absolute;
+    text-align: center;
+    top: 0;
+    left: 30px;
+    color: #fff;
+    font-size: 50px;
+    /* font-size: 30px; */
+}
+.mks .radius{
+    width: 100px;
+    height: 100px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    right: 60px;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+    padding-top: 10px;
+}
+.mks p{
+    position: absolute;
+    right: 55px;
+    top: 45px;
+    transform: translate(50%,50%);
+    color: #fff;
+    font-weight: bold;
+}
+.bouton{
+    position: absolute;
+    bottom: 60px;
+    left: 40px;
+    /* background-color: #000; */
+    padding: 20px;
+}
+.btn-one{
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor:pointer;
+    border: none;
+    border-left: 2px solid #0008ff;
+    margin-right: 30px;
+}
+.btn-two{
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor:pointer;
+    border: none;
+    border-left: 2px solid #2bff00;
+}
+button:hover{
+    background: #2bff00;
+    transition: 0.3s;
+}
